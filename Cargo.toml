@@ -3,13 +3,13 @@ resolver = "3"
 members = [
     "crates/chronobox-cow",
     "crates/chronobox-core",
+    "crates/chronobox-wasm",
 ]
 
 [workspace.package]
 version = "0.1.0"
 edition = "2024"
 license = "MIT"
-repository = "https://github.com/hydervali-yalamkur/chronobox"
 
 [workspace.dependencies]
 clonetree = "0.0.2"
@@ -20,3 +20,5 @@ serde_json = "1.0"
 uuid = { version = "1.0", features = ["v4", "serde"] }
 walkdir = "2.5"
 tempfile = "3.15"
+wasmtime = "51.0.2"
+wasmtime-wasi = "51.0.2"
