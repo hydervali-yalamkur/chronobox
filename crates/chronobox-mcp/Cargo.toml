@@ -1,0 +1,15 @@
+[package]
+name = "chronobox-mcp"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[[bin]]
+name = "cbox-mcp"
+path = "src/main.rs"
+
+[dependencies]
+chronobox-core = { path = "../chronobox-core" }
+chronobox-wasm = { path = "../chronobox-wasm" }
+serde.workspace = true
+serde_json.workspace = true
