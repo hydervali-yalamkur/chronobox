@@ -1,0 +1,12 @@
+[package]
+name = "chronobox-cow"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[dependencies]
+clonetree.workspace = true
+thiserror.workspace = true
+
+[dev-dependencies]
+tempfile.workspace = true
